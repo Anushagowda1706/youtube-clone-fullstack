@@ -1,0 +1,38 @@
+youtube-clone-fullstack
+│
+├── client
+│   ├── public
+│   ├── src
+│   │   ├── components
+│   │   │   ├── Navbar.js
+│   │   │   ├── VideoCard.js
+│   │   │   ├── Sidebar.js
+│   │   │
+│   │   ├── pages
+│   │   │   ├── Home.js
+│   │   │   ├── VideoPlayer.js
+│   │   │   ├── Upload.js
+│   │   │
+│   │   ├── App.js
+│   │   └── index.js
+│   │
+│   └── package.json
+│
+├── server
+│   ├── controllers
+│   │   └── videoController.js
+│   │
+│   ├── models
+│   │   └── videoModel.js
+│   │
+│   ├── routes
+│   │   └── videoRoutes.js
+│   │
+│   ├── server.js
+│   └── package.json
+│
+├── database
+│   └── schema.sql
+│
+├── README.md
+└── requirements.txt
